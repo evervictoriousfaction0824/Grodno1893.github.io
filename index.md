@@ -1,5 +1,5 @@
 ---
-title: "Class Project Template"
+title: The Khlysty and Skoptsy Sects: Anti-Sectarian Sexual Panic in Late Imperial Russia.
 layout: base
 date: 2025-10-21
 header-image: "/assets/images/sw-table.jpg"
@@ -9,7 +9,7 @@ header-position: 35% center
 ---
 
 # Your Class Project Name Goes Here
-
+In the Russian Empire, the Imperial order based around Autocracy, Orthodoxy and Nationality was undermined by splinter groups that rejected the State Russian Orthodox Church. Two of these sects, the Khlysty or Flagellants and the Skoptsy or Eunuchs, are remarkable for the horror they provoked in both internal and foreign public opinion. This site will explore the challenge to state orthodoxy in sexuality and gender these religious communities provoked. 
 This is your class project site, built with the [Xanthan framework](https://xanthan-web.github.io/xanthan/). Everything you see here is a placeholder — the title above, the essay topics, the images. Your course topic and your students' writing go here.
 
 To get a sense of what a finished project can look like, this template includes three sample essays on Southwest food history, generated with AI as stand-ins for real student work. Browse them to see how essays can use images, pull quotes, and scroll-driven backgrounds. Then start replacing them with your own material.
