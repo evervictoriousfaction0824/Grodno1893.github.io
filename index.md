@@ -12,7 +12,7 @@ header-position: 35% center
 In the Russian Empire, the Imperial order based around Autocracy, Orthodoxy and Nationality was undermined by splinter groups that rejected the State Russian Orthodox Church. Two of these sects, the Khlysty or Flagellants and the Skoptsy or Eunuchs, are remarkable for the horror they provoked in both internal and foreign public opinion. This site will explore the challenge to state orthodoxy in sexuality and gender these religious communities provoked. 
 This is your class project site, built with the [Xanthan framework](https://xanthan-web.github.io/xanthan/). Everything you see here is a placeholder — the title above, the essay topics, the images. Your course topic and your students' writing go here.
 
-Coynbeare claims that the Khlysty and Skoptsy are adoptionist groups, ie believing that Jesus did was not born the Son of God but became the Son of God n his Baptism. Coynbeare further claims that the Khlysty believe that the Holy Spirit can descend upon anyone, making any person a Christ. Hence the endonym of the group in Russian Khristovsh-tchina, literally “community of the christs” .[^Beaulieu402]
+Coynbeare claims that the Khlysty and Skoptsy are adoptionist groups, ie believing that Jesus was not born the Son of God but became the Son of God n his Baptism. Coynbeare further claims that the Khlysty believe that the Holy Spirit can descend upon anyone, making any person a Christ. Hence the endonym of the group in Russian Khristovsh-tchina, literally “community of the christs” .[^Beaulieu402]
 
 [^Beaulieu402]:Anatole Beaulieu, *The Empire of the Tsars and the Russians*, (London: The Knickerbocher Press, 1896) 402.
 
